@@ -15,5 +15,6 @@ This is a repository to play around with C++ reflection that was voted into the 
 
 - [Print all elements in a given namespace](./elements_in_namespace.cpp) ([Compiler explorer](https://godbolt.org/z/PrMzKcGvT))
 - [Print all classes in a given namespace](./classes_in_namespace.cpp) ([Compiler explorer](https://godbolt.org/z/YhG5PG583))
-- [Generate the binding code for emscripten for a class](./emscripten_bindings.cpp) ([Compiler explorer](https://godbolt.org/z/xxMscbhKr))
+- [Generate the binding code for emscripten for a class](./emscripten_bindings_without_std_array.cpp) ([Compiler explorer](https://godbolt.org/z/15Kxhj7xn))
+- [Generate the binding code for emscripten for a class (with std::array)](./emscripten_bindings.cpp) ([Compiler explorer](https://godbolt.org/z/xxMscbhKr))
 - [Generate the binding code for emscripten for a class (naïve approach not working)](./emscripten_bindings.cpp) ([Compiler explorer](https://godbolt.org/z/v5P8P4YM5))
